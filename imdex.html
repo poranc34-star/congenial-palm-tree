@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharmisth Chakma | GenAI Portfolio</title>
+    <!-- Load Inter font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <!-- Load Tailwind CSS from CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Styles - Using the Inter font */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8; /* Light blue-gray background */
+            padding: 20px 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            min-height: 100vh;
+        }
+
+        :root {
+            --color-primary: #0ea5e9; /* sky-500 */
+        }
+        .instagram-card {
+            /* Custom shadow for mobile app feel */
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            border: 1px solid rgba(14, 165, 233, 0.2);
+        }
+        .tab-btn.active {
+            color: var(--color-primary);
+            border-bottom: 2px solid var(--color-primary);
+        }
+        .main-app-wrapper {
+            width: 100%;
+            max-width: 540px; 
+            margin: 0 auto; 
+        }
+    </style>
+</head>
+<body>
+
+    <div id="portfolio-component-root" class="main-app-wrapper bg-white rounded-3xl overflow-hidden instagram-card">
+
+        <!-- Header (Instagram Style - Sticky) -->
+        <header class="p-4 flex items-center justify-between border-b border-gray-100 bg-sky-500/10 backdrop-blur-sm sticky top-0 z-10">
+            <div class="flex items-center">
+                <h1 class="text-xl font-extrabold text-sky-800">
+                    @DigiMarkEtc
+                </h1>
+            </div>
+            <!-- Settings Icon Placeholder (Simplified SVG) -->
+            <svg class="w-6 h-6 text-sky-700" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37.996.608 2.223.608 3.22 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </header>
+
+        <!-- Profile Summary Section -->
+        <section class="p-5">
+            <div class="flex items-center space-x-4 mb-4">
+                <!-- Profile Picture (Placeholder) -->
+                <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-full overflow-hidden bg-sky-200 p-1 border-4 border-sky-400 flex items-center justify-center flex-shrink-0 shadow-lg">
+                    <span class="text-3xl sm:text-4xl font-bold text-sky-800">SC</span>
+                </div>
+
+                <!-- Stats -->
+                <div class="flex flex-1 justify-around">
+                    <div class="text-center">
+                        <p class="font-black text-xl text-gray-800">4+</p>
+                        <p class="text-xs text-gray-500 font-medium">Projects</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="font-black text-xl text-gray-800">100%</p>
+                        <p class="text-xs text-gray-500 font-medium">Delivery</p>
+                    </div>
+                    <div class="text-center">
+                        <p class="font-black text-xl text-gray-800">5+</p>
+                        <p class="text-xs text-gray-500 font-medium">Skills</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- About Me / Bio Section -->
+            <h2 class="font-extrabold text-lg text-gray-900">Sharmisth Chakma</h2>
+            <p class="text-sm font-semibold text-sky-600 mb-2">Digital Marketing | Prompt Engineer | GenAI Analyst</p>
+
+            <p class="text-sm text-gray-700 mb-4">
+                👋 Transforming marketing campaigns with <strong>Generative AI</strong>. I specialize in <strong>Prompt Engineering</strong> for high-conversion content and analyzing applications to maximize ROI. Let's build the future of marketing, today!
+            </p>
+
+            <!-- Contact/Action Button -->
+            <div class="flex space-x-3 mb-6">
+                <button id="contact-btn"
+                    class="flex-1 px-4 py-2 text-sm font-bold text-white bg-sky-600 rounded-lg hover:bg-sky-700 transition duration-300 transform hover:scale-[1.02] shadow-lg shadow-sky-500/40">
+                    Get in Touch
+                </button>
+                <button data-target="proof-content" id="proof-section-btn"
+                    class="tab-btn flex-1 px-4 py-2 text-sm font-bold text-sky-600 border border-sky-500 bg-sky-50 rounded-lg hover:bg-sky-100 transition duration-300 transform hover:scale-[1.02]">
+                    View Proof
+                </button>
+            </div>
+
+            <!-- Social Media Handles -->
+            <div class="flex justify-center space-x-6 pt-4 border-t border-sky-100 mt-4">
+                <!-- Facebook -->
+                <a href="[YOUR_FACEBOOK_LINK]" target="_blank" class="text-gray-500 hover:text-sky-600 transition duration-200 transform hover:scale-110" aria-label="Facebook Profile">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.373 0 0 5.373 0 12c0 5.083 3.79 9.308 8.71 10.046v-7.39H6.108V12h2.602V9.673c0-2.583 1.549-3.992 3.884-3.992 1.117 0 2.302.199 2.302.199v2.529h-1.28c-1.258 0-1.65.783-1.65 1.57v1.88h2.813l-.45 2.856h-2.363v7.39C20.21 21.308 24 17.083 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                </a>
+                <!-- Instagram -->
+                <a href="[YOUR_INSTAGRAM_LINK]" target="_blank" class="text-gray-500 hover:text-sky-600 transition duration-200 transform hover:scale-110" aria-label="Instagram Profile">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.07 1.645.07 4.849 0 3.204-.012 3.584-.07 4.85-.148 3.228-1.667 4.771-4.919 4.919-1.266.058-1.646.07-4.85.07-3.204 0-3.584-.012-4.85-.07-3.268-.148-4.771-1.691-4.919-4.919-.058-1.265-.07-1.645-.07-4.849 0-3.204.012-3.584.07-4.85.148-3.228 1.667-4.771 4.919-4.919 1.266-.058 1.646-.07 4.85-.07zm0-2.163c-3.259 0-3.668.016-4.935.074C3.25 0.236 1.34 2.146 1.17 4.385c-.058 1.267-.074 1.676-.074 4.935s.016 3.668.074 4.935c.17 2.239 2.08 4.148 4.385 4.385 1.267.058 1.676.074 4.935.074s3.668-.016 4.935-.074c2.239-.17 4.148-2.08 4.385-4.385.058-1.267.074-1.676.074-4.935s-.016-3.668-.074-4.935c-.17-2.239-2.08-4.148-4.385-4.385-1.267-.058-1.676-.074-4.935-.074zM12 7c-2.76 0-5 2.24-5 5s2.24 5 5 5 5-2.24 5-5-2.24-5-5-5zm0 8c-1.657 0-3-1.343-3-3s1.343-3 3-3 3 1.343 3 3-1.343 3-3 3zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.796 0 1.441-.645 1.441-1.44s-.645-1.44-1.441-1.44z"/></svg>
+                </a>
+                <!-- Twitter/X -->
+                <a href="[YOUR_TWITTER_LINK]" target="_blank" class="text-gray-500 hover:text-sky-600 transition duration-200 transform hover:scale-110" aria-label="Twitter/X Profile">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.795-1.574 2.163-2.723-.951.555-2.005.959-3.127 1.184-.896-.959-2.173-1.559-3.591-1.559-2.71 0-4.908 2.2-4.908 4.908 0 .385.044.755.127 1.11-.795-.04-1.583-.21-2.316-.503-1.127 1.93-2.845 3.197-4.773 3.335-.357.026-.713.04-1.07.04-.233 0-.465-.01-.693-.036.786 2.443 2.502 4.257 4.542 5.093-1.656 1.298-3.744 1.842-5.875 1.842-.382 0-.76-.022-1.132-.067 2.133 1.353 4.665 2.146 7.425 2.146 8.914 0 13.784-7.382 13.784-13.784 0-.21-.005-.418-.013-.626.961-.695 1.795-1.562 2.456-2.548z"/></svg>
+                </a>
+            </div>
+        </section>
+
+        <!-- Navigation Tabs -->
+        <div class="flex border-b border-gray-200 sticky top-[72px] bg-white z-10">
+            <button class="tab-btn flex-1 p-3 text-sm font-bold text-gray-500 transition duration-200 hover:text-sky-600" data-target="services-content">
+                Services
+            </button>
+            <button class="tab-btn flex-1 p-3 text-sm font-bold text-gray-500 transition duration-200 hover:text-sky-600" data-target="demo-content">
+                Demos
+            </button>
+            <button class="tab-btn flex-1 p-3 text-sm font-bold text-gray-500 transition duration-200 hover:text-sky-600" data-target="live-project-content">
+                Projects
+            </button>
+            <button class="tab-btn flex-1 p-3 text-sm font-bold text-gray-500 transition duration-200 hover:text-sky-600" data-target="proof-content">
+                Proof
+            </button>
+        </div>
+
+
+        <!-- Dynamic Content Area -->
+        <main class="p-5">
+
+            <!-- 1. Services Section (Default View) -->
+            <div id="services-content" class="content-section grid grid-cols-1 gap-4">
+                <h3 class="text-xl font-black text-sky-700 mb-2 border-b pb-1">Core Services</h3>
+
+                <div class="p-4 bg-white rounded-xl shadow-md border-l-4 border-sky-500">
+                    <p class="font-bold text-gray-800">Prompt Engineering &amp; AI Content</p>
+                    <p class="text-sm text-gray-600">Creating highly optimized prompts for Chatbots, Copywriting, and Data Extraction, ensuring maximum quality and relevance.</p>
+                </div>
+                <div class="p-4 bg-white rounded-xl shadow-md border-l-4 border-sky-500">
+                    <p class="font-bold text-gray-800">GenAI Application Analysis</p>
+                    <p class="text-sm text-gray-600">Evaluating and integrating AI models into existing workflows (e.g., customer service, content generation pipeline) for measurable efficiency gains.</p>
+                </div>
+                <div class="p-4 bg-white rounded-xl shadow-md border-l-4 border-sky-500">
+                    <p class="font-bold text-gray-800">Full-Funnel Digital Marketing</p>
+                    <p class="text-sm text-gray-600">Strategy, execution, and optimization of PPC, SEO, and Social campaigns, powered by data and AI insights.</p>
+                </div>
+            </div>
+
+            <!-- 2. Demo Section -->
+            <div id="demo-content" class="content-section hidden">
+                <h3 class="text-xl font-black text-sky-700 mb-2 border-b pb-1">Demos &amp; Examples</h3>
+
+                <div class="space-y-4">
+                    <!-- Demo Item 1 -->
+                    <a href="[LINK_TO_GPT_PROMPT_DEMO]" target="_blank" class="block p-4 bg-white rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                        <p class="font-bold text-sky-600">Prompt Demo: High-Converting Ad Copy</p>
+                        <p class="text-sm text-gray-600">A documented prompt chain that generates AIDA-compliant Facebook ad copy in 5 seconds. <span class="text-xs text-sky-500 underline">View Case Study</span></p>
+                    </a>
+                    <!-- Demo Item 2 -->
+                    <a href="[LINK_TO_ANALYSIS_REPORT]" target="_blank" class="block p-4 bg-white rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                        <p class="font-bold text-sky-600">GenAI Tool Audit Report</p>
+                        <p class="text-sm text-gray-600">Example report on tool selection (e.g., evaluating Bard vs. ChatGPT vs. Claude for a specific business need). <span class="text-xs text-sky-500 underline">Download PDF</span></p>
+                    </a>
+                </div>
+            </div>
+
+            <!-- 3. Live Project Section -->
+            <div id="live-project-content" class="content-section hidden">
+                <h3 class="text-xl font-black text-sky-700 mb-2 border-b pb-1">Latest Live Projects</h3>
+                <div class="space-y-4">
+                    <!-- Project Item 1 -->
+                    <div class="p-4 bg-white rounded-xl shadow-md border-t-4 border-indigo-500">
+                        <p class="font-bold text-gray-800">E-commerce Chatbot Integration</p>
+                        <p class="text-sm text-gray-600 mb-2"><strong>Result:</strong> Reduced customer support response time by <strong>75%</strong> by deploying a custom-trained GenAI knowledge base chatbot.</p>
+                        <span class="inline-block text-xs font-medium bg-indigo-100 text-indigo-800 px-2 py-0.5 rounded-full">#GenAI</span>
+                        <span class="inline-block text-xs font-medium bg-indigo-100 text-indigo-800 px-2 py-0.5 rounded-full">#Ecom</span>
+                    </div>
+                    <!-- Project Item 2 -->
+                    <div class="p-4 bg-white rounded-xl shadow-md border-t-4 border-indigo-500">
+                        <p class="font-bold text-gray-800">SEO Content Generation System</p>
+                        <p class="text-sm text-gray-600 mb-2"><strong>Result:</strong> Scaled blog content production by <strong>400%</strong> using a proprietary prompt library. Saw a 15% increase in organic traffic in 3 months.</p>
+                        <span class="inline-block text-xs font-medium bg-indigo-100 text-indigo-800 px-2 py-0.5 rounded-full">#SEO</span>
+                        <span class="inline-block text-xs font-medium bg-indigo-100 text-indigo-800 px-2 py-0.5 rounded-full">#Prompting</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Proof Section (Testimonials/Results) -->
+            <div id="proof-content" class="content-section hidden">
+                <h3 class="text-xl font-black text-sky-700 mb-2 border-b pb-1">Client Proof &amp; Testimonials</h3>
+
+                <div class="space-y-4">
+                    <div class="p-4 bg-sky-50 rounded-xl border border-sky-200 shadow-md">
+                        <p class="italic text-gray-700 mb-2">&quot;Sharmisth's prompt engineering increased our campaign CTR by 30%. The results were immediate and impactful.&quot;</p>
+                        <p class="text-xs font-semibold text-sky-600">- Jane D., Head of Marketing</p>
+                    </div>
+                    <div class="p-4 bg-sky-50 rounded-xl border border-sky-200 shadow-md">
+                        <p class="italic text-gray-700 mb-2">&quot;The GenAI analysis he provided saved us thousands in unnecessary software subscriptions. Clear ROI.&quot;</p>
+                        <p class="text-xs font-semibold text-sky-600">- Michael B., Tech Founder</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- Contact Section -->
+            <section id="contact-section-internal" class="pt-8 mt-8 border-t border-gray-200">
+                <h3 class="text-xl font-black text-sky-700 mb-4">Contact &amp; Connect</h3>
+                <div class="space-y-3 mb-6">
+                    <div class="flex items-center space-x-3 p-3 bg-white rounded-lg shadow-inner">
+                        <svg class="w-6 h-6 text-sky-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8m-2 4v7a2 2 0 01-2 2H5a2 2 0 01-2-2v-7"/></svg>
+                        <a href="mailto:youremail@example.com" class="text-gray-700 font-medium hover:text-sky-600 transition">youremail@example.com</a>
+                    </div>
+                    <!-- My Thoughts Link -->
+                    <div class="flex items-center space-x-3 p-3 bg-white rounded-lg shadow-inner">
+                        <svg class="w-6 h-6 text-sky-500" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                        <a href="[LINK_TO_YOUR_BLOG_OR_THOUGHTS_PAGE]" target="_blank" class="text-gray-700 font-medium hover:text-sky-600 transition">My Thoughts</a>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <!-- Footer -->
+        <footer class="p-4 text-center text-xs text-gray-500 border-t border-gray-100 mt-4 bg-sky-50">
+            &copy; 2025 Sharmisth Chakma. Built with a passion for GenAI.
+        </footer>
+    </div>
+                            
+    <!-- JavaScript for Tab Switching and Scrolling -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const root = document.getElementById('portfolio-component-root');
+            
+            if (root) {
+                const tabs = root.querySelectorAll('.tab-btn');
+                const sections = root.querySelectorAll('.content-section');
+                const contactBtn = document.getElementById('contact-btn');
+                const contactSection = document.getElementById('contact-section-internal');
+
+                const switchTab = (targetId) => {
+                    tabs.forEach(btn => btn.classList.remove('active'));
+                    sections.forEach(section => section.classList.add('hidden'));
+
+                    const targetBtn = root.querySelector(`[data-target='${targetId}']`);
+                    if (targetBtn) {
+                            targetBtn.classList.add('active');
+                    }
+                    const targetContent = document.getElementById(targetId);
+                    if (targetContent) {
+                        targetContent.classList.remove('hidden');
+                    }
+
+                    // Scroll to the content area for a good mobile experience
+                    const mainElement = root.querySelector('main');
+                    if (mainElement) {
+                            mainElement.scrollIntoView({ behavior: 'smooth', block: 'start', inline: 'nearest' });
+                    }
+                };
+
+                tabs.forEach(tab => {
+                    tab.addEventListener('click', (event) => {
+                        switchTab(event.currentTarget.dataset.target);
+                    });
+                });
+
+                const proofBtn = document.getElementById('proof-section-btn');
+                if(proofBtn) {
+                    proofBtn.addEventListener('click', (event) => {
+                        switchTab(event.currentTarget.dataset.target);
+                    });
+                }
+
+                if(contactBtn && contactSection) {
+                    contactBtn.addEventListener('click', () => {
+                        contactSection.scrollIntoView({behavior: 'smooth', block: 'start'});
+                    });
+                }
+                
+                // Set the default active tab on load
+                switchTab('services-content');
+            }
+        });
+    </script>
+
+</body>
+</html>
+
